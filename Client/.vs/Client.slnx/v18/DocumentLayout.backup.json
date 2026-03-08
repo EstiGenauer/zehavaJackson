@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|d:\\\u05D9\u05D1 zaza computers\\project-bagrut\\\u05E9\u05E8\u05EA\\client\\katzefetapp\\customer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\customer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\customer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\customer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\manager.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\manager.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\manager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\manager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\open.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\open.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\open.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\open.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\payment.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\payment.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\payment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\payment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\product.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\product.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\product.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\product.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\signin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\signin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\signin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\signin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\choose.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\choose.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\var.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\var.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\katzefetapp\\choose.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B120EB5-F2BB-45B9-869C-159998FA53BF}|KatzefetApp\\KatzefetApp.csproj|solutionrelative:katzefetapp\\choose.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\MainWindow.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\MainWindow.xaml",
+              "RelativeToolTip": "KatzefetApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T10:03:11.149Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:07:40.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Payment.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Payment.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\Payment.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Payment.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\Payment.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:07:12.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Product.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\Product.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Product.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\Product.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:06:39.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Var.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Var.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\Var.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Var.cs",
+              "RelativeToolTip": "KatzefetApp\\Var.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:12:01.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Choose.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Choose.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\Choose.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Choose.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\Choose.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:49:10.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Open.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Open.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\Open.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Open.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\Open.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAlwB4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:03:38.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Manager.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Manager.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\Manager.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Manager.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\Manager.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:02:27.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Manager.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Manager.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\Manager.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Manager.xaml",
+              "RelativeToolTip": "KatzefetApp\\Manager.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T10:01:59.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Payment.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Payment.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\Payment.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Payment.xaml",
+              "RelativeToolTip": "KatzefetApp\\Payment.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T09:57:00.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Product.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\Product.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Product.xaml",
+              "RelativeToolTip": "KatzefetApp\\Product.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T09:56:50.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Customer.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\Customer.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Customer.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\Customer.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAywB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:49:00.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Customer.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\Customer.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Customer.xaml",
+              "RelativeToolTip": "KatzefetApp\\Customer.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T13:48:01.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Choose.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Choose.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\Choose.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Choose.xaml",
+              "RelativeToolTip": "KatzefetApp\\Choose.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T13:39:49.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Open.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Open.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\Open.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\Open.xaml",
+              "RelativeToolTip": "KatzefetApp\\Open.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T13:39:34.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogIn.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\LogIn.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\LogIn.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\LogIn.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\LogIn.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:28:00.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LogIn.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\LogIn.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\LogIn.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\LogIn.xaml",
+              "RelativeToolTip": "KatzefetApp\\LogIn.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T13:27:42.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SignIn.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\SignIn.xaml.cs",
+              "RelativeDocumentMoniker": "KatzefetApp\\SignIn.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\SignIn.xaml.cs",
+              "RelativeToolTip": "KatzefetApp\\SignIn.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:22:40.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignIn.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\SignIn.xaml",
+              "RelativeDocumentMoniker": "KatzefetApp\\SignIn.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Client\\KatzefetApp\\SignIn.xaml",
+              "RelativeToolTip": "KatzefetApp\\SignIn.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T13:21:16.745Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

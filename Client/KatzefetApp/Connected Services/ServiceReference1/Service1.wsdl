@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="Service1" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Katzefet/Service1/?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Katzefet/Service1/?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Katzefet/Service1/?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Model" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IService1_SelectAllCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllOrderDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllOrderDetail" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllOrderDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllOrderDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDOrderDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDOrderDetail" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDOrderDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDOrderDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertOrderDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertOrderDetail" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertOrderDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertOrderDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateOrderDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateOrderDetail" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateOrderDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateOrderDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOrderDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrderDetail" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOrderDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrderDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectByIDProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectByIDProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteProductResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IService1">
+    <wsdl:operation name="SelectAllCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllCustomer" message="tns:IService1_SelectAllCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllCustomerResponse" message="tns:IService1_SelectAllCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectByIDCustomer" message="tns:IService1_SelectByIDCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectByIDCustomerResponse" message="tns:IService1_SelectByIDCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertCustomer" message="tns:IService1_InsertCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertCustomerResponse" message="tns:IService1_InsertCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateCustomer" message="tns:IService1_UpdateCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateCustomerResponse" message="tns:IService1_UpdateCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllOrder" message="tns:IService1_SelectAllOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllOrderResponse" message="tns:IService1_SelectAllOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectByIDOrder" message="tns:IService1_SelectByIDOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectByIDOrderResponse" message="tns:IService1_SelectByIDOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertOrder" message="tns:IService1_InsertOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertOrderResponse" message="tns:IService1_InsertOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateOrder" message="tns:IService1_UpdateOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateOrderResponse" message="tns:IService1_UpdateOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteOrder" message="tns:IService1_DeleteOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteOrderResponse" message="tns:IService1_DeleteOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllOrderDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllOrderDetail" message="tns:IService1_SelectAllOrderDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllOrderDetailResponse" message="tns:IService1_SelectAllOrderDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDOrderDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectByIDOrderDetail" message="tns:IService1_SelectByIDOrderDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectByIDOrderDetailResponse" message="tns:IService1_SelectByIDOrderDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertOrderDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertOrderDetail" message="tns:IService1_InsertOrderDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertOrderDetailResponse" message="tns:IService1_InsertOrderDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateOrderDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateOrderDetail" message="tns:IService1_UpdateOrderDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateOrderDetailResponse" message="tns:IService1_UpdateOrderDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrderDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteOrderDetail" message="tns:IService1_DeleteOrderDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteOrderDetailResponse" message="tns:IService1_DeleteOrderDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllProduct" message="tns:IService1_SelectAllProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllProductResponse" message="tns:IService1_SelectAllProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectByIDProduct" message="tns:IService1_SelectByIDProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectByIDProductResponse" message="tns:IService1_SelectByIDProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertProduct" message="tns:IService1_InsertProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertProductResponse" message="tns:IService1_InsertProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateProduct" message="tns:IService1_UpdateProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateProductResponse" message="tns:IService1_UpdateProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteProduct" message="tns:IService1_DeleteProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteProductResponse" message="tns:IService1_DeleteProduct_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IService1" type="tns:IService1">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="SelectAllCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectByIDCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectByIDOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllOrderDetail">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllOrderDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDOrderDetail">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectByIDOrderDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertOrderDetail">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertOrderDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateOrderDetail">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateOrderDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrderDetail">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteOrderDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectByIDProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectByIDProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service1">
+    <wsdl:port name="BasicHttpBinding_IService1" binding="tns:BasicHttpBinding_IService1">
+      <soap:address location="http://localhost:8733/Design_Time_Addresses/Katzefet/Service1/" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

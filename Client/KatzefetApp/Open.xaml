@@ -1,0 +1,24 @@
+﻿<Page x:Class="KatzefetApp.Open"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:KatzefetApp"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"  Background="Honeydew"
+      Title="Open">
+
+    <Grid>
+        <Grid>
+            <TextBlock Text="בס'ד" VerticalAlignment="Top" HorizontalAlignment="Right"></TextBlock>
+        </Grid>
+        <Grid>
+
+            <TextBlock Width="620" Height="200" Text="Welcome To " FontSize="115" Margin="82,25,98,225" FontFamily="Constantia" Foreground="Coral" ></TextBlock>
+        <TextBlock Width="440" Height="150" Text="Katzefet!" FontSize="115" Margin="178,184,182,116" FontFamily="Constantia" Foreground="Coral" ></TextBlock>
+        <!--if possible add sprinkles-->
+        <Button x:Name="Continue" Content="Continue" Width="220" Height="60" FontSize="50" FontFamily="Constantia" Margin="275,350,275,0" Foreground="Honeydew" Background="Coral" Click="Continue_Click_1"  ></Button>
+       
+    </Grid>
+    </Grid>
+</Page>
