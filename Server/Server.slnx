@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Host/Host.csproj" Id="dce393c4-8681-4abf-81ef-5e0967bb5eb6" />
+  <Project Path="Katzefet/Katzefet.csproj" Id="8521ae32-9275-4060-ab5a-cb8087175635" />
+  <Project Path="Model/Model.csproj" Id="32bcd415-60d6-4963-a28c-183d31c573e9" />
+  <Project Path="ViewModel/ViewModel.csproj" Id="398a9819-85a7-40d7-9720-6d0d81e8eec2" />
+</Solution>

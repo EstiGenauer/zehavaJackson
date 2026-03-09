@@ -1,0 +1,276 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE393C4-8681-4ABF-81EF-5E0967BB5EB6}|Host\\Host.csproj|d:\\\u05D9\u05D1 zaza computers\\project-bagrut\\\u05E9\u05E8\u05EA\\server\\host\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DCE393C4-8681-4ABF-81EF-5E0967BB5EB6}|Host\\Host.csproj|solutionrelative:host\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE393C4-8681-4ABF-81EF-5E0967BB5EB6}|Host\\Host.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\host\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DCE393C4-8681-4ABF-81EF-5E0967BB5EB6}|Host\\Host.csproj|solutionrelative:host\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8521AE32-9275-4060-AB5A-CB8087175635}|Katzefet\\Katzefet.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\katzefet\\iservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8521AE32-9275-4060-AB5A-CB8087175635}|Katzefet\\Katzefet.csproj|solutionrelative:katzefet\\iservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8521AE32-9275-4060-AB5A-CB8087175635}|Katzefet\\Katzefet.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\katzefet\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8521AE32-9275-4060-AB5A-CB8087175635}|Katzefet\\Katzefet.csproj|solutionrelative:katzefet\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{398A9819-85A7-40D7-9720-6D0D81E8EEC2}|ViewModel\\ViewModel.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\viewmodel\\customerdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{398A9819-85A7-40D7-9720-6D0D81E8EEC2}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\customerdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\customerlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\customerlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{398A9819-85A7-40D7-9720-6D0D81E8EEC2}|ViewModel\\ViewModel.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\viewmodel\\orderdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{398A9819-85A7-40D7-9720-6D0D81E8EEC2}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\orderdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\orderdetaillist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\orderdetaillist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\model\\orderlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BCD415-60D6-4963-A28C-183D31C573E9}|Model\\Model.csproj|solutionrelative:model\\orderlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE393C4-8681-4ABF-81EF-5E0967BB5EB6}|Host\\Host.csproj|D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\host\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE393C4-8681-4ABF-81EF-5E0967BB5EB6}|Host\\Host.csproj|solutionrelative:host\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Model\\BaseEntity.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\BaseEntity.cs",
+              "RelativeToolTip": "Model\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:22:26.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderDB.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\ViewModel\\OrderDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\OrderDB.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\ViewModel\\OrderDB.cs",
+              "RelativeToolTip": "ViewModel\\OrderDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:22:21.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductList.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\ProductList.cs",
+              "RelativeDocumentMoniker": "Model\\ProductList.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\ProductList.cs",
+              "RelativeToolTip": "Model\\ProductList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:06:20.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "Model\\OrderDetail.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\OrderDetail.cs",
+              "RelativeToolTip": "Model\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:06:12.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\Customer.cs",
+              "RelativeDocumentMoniker": "Model\\Customer.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\Customer.cs",
+              "RelativeToolTip": "Model\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:06:00.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerList.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\CustomerList.cs",
+              "RelativeDocumentMoniker": "Model\\CustomerList.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\CustomerList.cs",
+              "RelativeToolTip": "Model\\CustomerList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:05:59.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderDetailList.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\OrderDetailList.cs",
+              "RelativeDocumentMoniker": "Model\\OrderDetailList.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\OrderDetailList.cs",
+              "RelativeToolTip": "Model\\OrderDetailList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:05:57.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerDB.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\ViewModel\\CustomerDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\CustomerDB.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\ViewModel\\CustomerDB.cs",
+              "RelativeToolTip": "ViewModel\\CustomerDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:05:55.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderList.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\OrderList.cs",
+              "RelativeDocumentMoniker": "Model\\OrderList.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\OrderList.cs",
+              "RelativeToolTip": "Model\\OrderList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:05:12.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Service1.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Katzefet\\Service1.cs",
+              "RelativeDocumentMoniker": "Katzefet\\Service1.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Katzefet\\Service1.cs",
+              "RelativeToolTip": "Katzefet\\Service1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAGAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:03:34.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IService1.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Katzefet\\IService1.cs",
+              "RelativeDocumentMoniker": "Katzefet\\IService1.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Katzefet\\IService1.cs",
+              "RelativeToolTip": "Katzefet\\IService1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:03:30.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Model\\Product.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\Product.cs",
+              "RelativeToolTip": "Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:12:07.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "Model\\Order.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Model\\Order.cs",
+              "RelativeToolTip": "Model\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:04:05.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Host\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Host\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Host\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Host\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:26:11.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Host\\App.config",
+              "RelativeDocumentMoniker": "Host\\App.config",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Host\\App.config",
+              "RelativeToolTip": "Host\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-11T12:37:20.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Host\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Host\\MainWindow.xaml",
+              "ToolTip": "D:\\\u05D9\u05D1 zaza computers\\PROJECT-BAGRUT\\\u05E9\u05E8\u05EA\\Server\\Host\\MainWindow.xaml",
+              "RelativeToolTip": "Host\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-11T12:48:39.84Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\bin\Debug\Katzefet.dll
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\bin\Debug\Katzefet.pdb
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\obj\Debug\Katzefet.csproj.AssemblyReference.cache
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\obj\Debug\Katzefet.csproj.CoreCompileInputs.cache
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\obj\Debug\Katzefet.dll
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\obj\Debug\Katzefet.pdb
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\bin\Debug\Model.dll
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\bin\Debug\ViewModel.dll
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\bin\Debug\Model.pdb
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\bin\Debug\ViewModel.pdb
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\Katzefet\obj\Debug\Katzefet.csproj.Up2Date

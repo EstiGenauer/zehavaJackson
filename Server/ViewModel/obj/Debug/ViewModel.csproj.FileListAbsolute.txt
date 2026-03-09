@@ -1,0 +1,9 @@
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\bin\Debug\ViewModel.dll
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\bin\Debug\ViewModel.pdb
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\bin\Debug\Model.dll
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\bin\Debug\Model.pdb
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\obj\Debug\ViewModel.dll
+D:\יב zaza computers\PROJECT-BAGRUT\שרת\Server\ViewModel\obj\Debug\ViewModel.pdb
